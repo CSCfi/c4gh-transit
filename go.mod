@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	github.com/CSCfi/vault-testing-stepwise v0.11.0
-	github.com/bmatcuk/doublestar/v4 v4.10.4
+	github.com/bmatcuk/doublestar/v4 v4.10.7
 	github.com/fatih/structs v1.1.0
 	github.com/hashicorp/go-hclog v1.6.3
 	github.com/hashicorp/vault/api v1.23.0
